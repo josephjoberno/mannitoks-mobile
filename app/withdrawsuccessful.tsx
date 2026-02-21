@@ -31,9 +31,9 @@ export default function WithdrawSuccessful({
     transactionId = '241220230942',
     referenceId = 'J2D8ZOX4',
     notes = 'Withdraw for traveling and vacation needs.',
-    onClose,
-    onDownload,
-    onShare,
+    _onClose,
+    _onDownload,
+    _onShare,
 }: WithdrawProps) {
     const navigation = useNavigation<NavigationProp<any>>();
     const { colors, dark } = useTheme();

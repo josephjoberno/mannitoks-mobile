@@ -48,7 +48,7 @@ const initialState = {
 const SettingsMyProfile = () => {
     const navigation = useNavigation<NavigationProp<any>>();
     const [image, setImage] = useState<any>(null);
-    const [error, setError] = useState();
+    const [_error, _setError] = useState();
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
     const [areas, setAreas] = useState([]);
     const [selectedArea, setSelectedArea] = useState<any>(null);
@@ -63,7 +63,7 @@ const SettingsMyProfile = () => {
         { label: 'Other', value: 'other' },
     ];
 
-    const handleGenderChange = (value: any) => {
+    const _handleGenderChange = (value: any) => {
         setSelectedGender(value);
     };
 
@@ -89,10 +89,10 @@ const SettingsMyProfile = () => {
         }, [dispatchFormState]);
 
     useEffect(() => {
-        if (error) {
-            Alert.alert('An error occured', error)
+        if (_error) {
+            Alert.alert('An error occured', _error)
         }
-    }, [error]);
+    }, [_error]);
 
     const pickImage = async () => {
         try {
@@ -101,7 +101,7 @@ const SettingsMyProfile = () => {
             if (!tempUri) return
             // Set the image
             setImage({ uri: tempUri })
-        } catch (error) { }
+        } catch (_error) { }
     };
 
     // Fectch codes from rescountries api
@@ -127,7 +127,7 @@ const SettingsMyProfile = () => {
 
                 setAreas(areaData);
                 if (areaData.length > 0) {
-                    let defaultData = areaData.filter((a: any) => a.code == "US");
+                    let defaultData = areaData.filter((a: any) => a.code === "US");
 
                     if (defaultData.length > 0) {
                         setSelectedArea(defaultData[0])
@@ -147,8 +147,8 @@ const SettingsMyProfile = () => {
                         flexDirection: "row"
                     }}
                     onPress={() => {
-                        setSelectedArea(item),
-                            setModalVisible(false)
+                        setSelectedArea(item);
+                        setModalVisible(false);
                     }}>
                     <Image
                         source={{ uri: item.flag }}
@@ -471,31 +471,6 @@ const styles = StyleSheet.create({
         marginTop: 6,
         marginBottom: 2
     }
-});
-
-const pickerSelectStyles = StyleSheet.create({
-    inputIOS: {
-        fontSize: 16,
-        paddingHorizontal: 10,
-        color: COLORS.greyscale600,
-        paddingRight: 30,
-        height: 58,
-        width: SIZES.width - 32,
-        alignItems: 'center',
-        backgroundColor: COLORS.greyscale500,
-        borderRadius: 16
-    },
-    inputAndroid: {
-        fontSize: 16,
-        paddingHorizontal: 10,
-        color: COLORS.greyscale600,
-        paddingRight: 30,
-        height: 58,
-        width: SIZES.width - 32,
-        alignItems: 'center',
-        backgroundColor: COLORS.greyscale500,
-        borderRadius: 16
-    },
 });
 
 export default SettingsMyProfile

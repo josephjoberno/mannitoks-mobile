@@ -22,17 +22,17 @@ export default function SearchContact({
     name = 'Brooklyn Simmons',
     email = 'brooklyn.simmons@gmail.com',
     avatar = images.user4,
-    isFavorite = true,
-    onRequest,
-    onSend,
-    onDelete,
+    _isFavorite = true,
+    _onRequest,
+    _onSend,
+    _onDelete,
 }: ContactDetailsProps) {
     const router = useRouter();
     const doneSheetRef = useRef<any>(null);
     const { colors, dark } = useTheme();
     const navigation = useNavigation<NavigationProp<any>>();
 
-    const openConfirm = () => doneSheetRef.current?.open();
+    const _openConfirm = () => doneSheetRef.current?.open();
 
     return (
         <SafeAreaView style={[styles.safe, { backgroundColor: colors.background }]}>
@@ -67,7 +67,7 @@ export default function SearchContact({
                     }]}>{email}</Text>
                     <Text style={[styles.metaText, {
                         color: dark ? COLORS.grayscale200 : '#9CA3AF'
-                    }]}>SwiftPay Account</Text>
+                    }]}>Mannitoks Account</Text>
                 </View>
 
                 <View style={[styles.divider, { backgroundColor: dark ? COLORS.grayscale700 : '#E6E6E6' }]} />

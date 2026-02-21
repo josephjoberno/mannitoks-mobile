@@ -39,7 +39,7 @@ type Props = {
 const FillYourProfile: React.FC<Props> = ({ progress = 0.9 }) => {
     const nav = useNavigation<any>();
     const [image, setImage] = useState<any>(null);
-    const [error, setError] = useState();
+    const [error, _setError] = useState();
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
     const [areas, setAreas] = useState([]);
     const [selectedArea, setSelectedArea] = useState<any>(null);
@@ -98,7 +98,7 @@ const FillYourProfile: React.FC<Props> = ({ progress = 0.9 }) => {
 
                 setAreas(areaData);
                 if (areaData.length > 0) {
-                    let defaultData = areaData.filter((a: any) => a.code == "US");
+                    let defaultData = areaData.filter((a: any) => a.code === "US");
 
                     if (defaultData.length > 0) {
                         setSelectedArea(defaultData[0])
@@ -115,7 +115,7 @@ const FillYourProfile: React.FC<Props> = ({ progress = 0.9 }) => {
 
             // set the image
             setImage({ uri: tempUri })
-        } catch (error) { }
+        } catch (_error) { }
     };
 
     // render countries codes modal

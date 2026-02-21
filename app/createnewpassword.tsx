@@ -47,8 +47,8 @@ const CreateNewPassword = () => {
     const { colors, dark } = useTheme();
     const { navigate } = useNavigation<Nav>();
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
-    const [isLoading, setIsLoading] = useState(false);
-    const [error, setError] = useState(null);
+    const [_isLoading, _setIsLoading] = useState(false);
+    const [_error, _setError] = useState(null);
     const [modalVisible, setModalVisible] = useState(false);
 
 

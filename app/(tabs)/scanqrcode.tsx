@@ -19,7 +19,7 @@ const FRAME_SIZE = Math.min(SIZES.width * 0.75, 280);
 
 const ScanQRCodeScreen: React.FC = () => {
   const navigation = useNavigation<NavigationProp<any>>();
-  const { dark } = useTheme();
+  const { dark: _dark } = useTheme();
   const [permission, requestPermission] = useCameraPermissions();
   const cameraRef = useRef<CameraView>(null);
   const [torchOn, setTorchOn] = useState(false);
@@ -27,9 +27,9 @@ const ScanQRCodeScreen: React.FC = () => {
 
   useEffect(() => {
     if (!permission) requestPermission();
-  }, []);
+  }, [permission, requestPermission]);
 
-  const handleBarCodeScanned = ({ data }: { data: string }) => {
+  const handleBarCodeScanned = ({ data: _data }: { data: string }) => {
     if (scanned) return;
     setScanned(true);
     // Example: navigate or handle the scanned result

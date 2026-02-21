@@ -41,7 +41,7 @@ const initialState: FormState = {
 const AddNewContact = () => {
     const navigation = useNavigation<NavigationProp<any>>();
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
-    const [error, setError] = useState(null);
+    const [error, _setError] = useState(null);
     const { colors, dark } = useTheme();
 
     const inputChangedHandler = useCallback(

@@ -43,7 +43,7 @@ const SettingsTermsOfService = () => {
                         </Text>
                     </Text>
                     <Text style={[styles.paragraph, { color: dark ? COLORS.grayscale400 : '#5A5A5A' }]}>
-                        Welcome to SwiftPay! By using our money transfer services, you agree to the following Terms of
+                        Welcome to Mannitoks! By using our money transfer services, you agree to the following Terms of
                         Service:
                     </Text>
 
@@ -60,7 +60,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={3}
                         title="Transfers & Wallet"
-                        body="You can send and receive money to and from SwiftPay users, bank accounts, and supported wallets where available. Transfer speed depends on corridors, recipient banks, and compliance checks."
+                        body="You can send and receive money to and from Mannitoks users, bank accounts, and supported wallets where available. Transfer speed depends on corridors, recipient banks, and compliance checks."
                     />
                     <Section
                         index={4}
@@ -75,7 +75,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={6}
                         title="Prohibited Use"
-                        body="You agree not to use SwiftPay for illegal activity, fraud, scams, money laundering, terrorist financing, or prohibited goods/services. We may report and restrict accounts that violate these terms."
+                        body="You agree not to use Mannitoks for illegal activity, fraud, scams, money laundering, terrorist financing, or prohibited goods/services. We may report and restrict accounts that violate these terms."
                     />
                     <Section
                         index={7}
@@ -90,7 +90,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={9}
                         title="Reversals, Refunds & Errors"
-                        body="Transfers to SwiftPay users are typically instant and final. Bank transfers may be canceled only if still pending. If you notice an unauthorized or incorrect transfer, contact Support immediately so we can investigate."
+                        body="Transfers to Mannitoks users are typically instant and final. Bank transfers may be canceled only if still pending. If you notice an unauthorized or incorrect transfer, contact Support immediately so we can investigate."
                     />
                     <Section
                         index={10}
@@ -100,7 +100,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={11}
                         title="Intellectual Property"
-                        body="SwiftPay, including all content, trademarks, and technology, is protected by intellectual property laws. You may not copy, modify, or reverse engineer any part of the app or services."
+                        body="Mannitoks, including all content, trademarks, and technology, is protected by intellectual property laws. You may not copy, modify, or reverse engineer any part of the app or services."
                     />
                     <Section
                         index={12}
@@ -115,7 +115,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={14}
                         title="Limitation of Liability"
-                        body="To the maximum extent permitted by law, SwiftPay is not liable for indirect, incidental, or consequential damages arising from your use of the services."
+                        body="To the maximum extent permitted by law, Mannitoks is not liable for indirect, incidental, or consequential damages arising from your use of the services."
                     />
                     <Section
                         index={15}
@@ -125,7 +125,7 @@ const SettingsTermsOfService = () => {
                     <Section
                         index={16}
                         title="Contact Us"
-                        body="Questions about these Terms? Reach us at terms@swiftpay.app."
+                        body="Questions about these Terms? Reach us at terms@mannitoks.app."
                     />
                 </ScrollView>
             </View>

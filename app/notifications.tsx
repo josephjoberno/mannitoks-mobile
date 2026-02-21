@@ -34,7 +34,7 @@ const SECTIONS: NotifSection[] = [
             {
                 id: 'n1',
                 title: 'New Updates Available!',
-                message: 'Update the SwiftPay app and enjoy new features for a better financial experience.',
+                message: 'Update the Mannitoks app and enjoy new features for a better financial experience.',
                 time: '09:41 AM',
                 kind: 'app_update',
             },
@@ -224,15 +224,15 @@ const Notifications = () => {
         );
     };
 
-    const onPressRow = (item: NotificationItem) => {
+    const onPressRow = (_item: NotificationItem) => {
         // Navigate to details if you want (wire up with expo-router or navigation)
     };
 
 
-    const acceptReq = (item: NotificationItem) => {
+    const acceptReq = (_item: NotificationItem) => {
         // handle accept
     };
-    const declineReq = (item: NotificationItem) => {
+    const declineReq = (_item: NotificationItem) => {
         // handle decline
     };
 

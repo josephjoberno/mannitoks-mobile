@@ -33,9 +33,9 @@ export default function TopupSuccessful({
     transactionId = '241220230942',
     referenceId = 'J2D8ZOX4',
     notes = 'Top up for the salary of design freelancers.',
-    onClose,
-    onDownload,
-    onShare,
+    _onClose,
+    _onDownload,
+    _onShare,
 }: TopupProps) {
     const navigation = useNavigation<NavigationProp<any>>();
     const { colors, dark } = useTheme();
@@ -77,7 +77,7 @@ export default function TopupSuccessful({
                     <Image source={dark ? illustrations.successDark : illustrations.success} resizeMode='contain' style={styles.successIcon} />
                 </View>
                 <Text style={[styles.amountText, { color: dark ? COLORS.white : COLORS.greyscale900 }]}>${fmt(amount)}</Text>
-                <Text style={[styles.sentTo, { color: dark ? COLORS.grayscale100 : '#6A6A6A' }]}>You top up to SwiftPay Balance</Text>
+                <Text style={[styles.sentTo, { color: dark ? COLORS.grayscale100 : '#6A6A6A' }]}>You top up to Mannitoks Balance</Text>
                 <Text style={[styles.emailText, { color: dark ? COLORS.grayscale100 : '#6A6A6A' }]}>{recipient}</Text>
 
                 {/* Summary Card */}

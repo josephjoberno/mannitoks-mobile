@@ -20,7 +20,7 @@ export default function AmountToTopup({ availableBalance = 9645.5, initialAmount
     // keep value as cents to avoid float drift
     const [cents, setCents] = useState<number>(Math.round(initialAmount * 100));
     const navigation = useNavigation<NavigationProp<any>>();
-    const { colors, dark } = useTheme();
+    const { dark } = useTheme();
 
     const amount = useMemo(() => cents / 100, [cents]);
     const balanceOk = amount > 0 && amount <= availableBalance;

@@ -20,9 +20,9 @@ export default function ContactDetails({
     name = 'Charlotte Hanlin',
     email = 'charlotte.hanlin@gmail.com',
     avatar = images.user3,
-    onRequest,
-    onSend,
-    onDelete,
+    _onRequest,
+    _onSend,
+    _onDelete,
 }: ContactDetailsFromQrCodeProps) {
     const router = useRouter();
     const { colors, dark } = useTheme();
@@ -55,7 +55,7 @@ export default function ContactDetails({
                     }]}>{email}</Text>
                     <Text style={[styles.metaText, {
                         color: dark ? COLORS.white : '#9CA3AF'
-                    }]}>SwiftPay Account</Text>
+                    }]}>Mannitoks Account</Text>
                 </View>
 
                 <View style={[styles.divider, {

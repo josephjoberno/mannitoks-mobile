@@ -12,7 +12,7 @@ import { useTheme } from '../theme/ThemeProvider';
 const SettingsNotifications = () => {
   const { colors } = useTheme();
 
-  // Individual notification toggles (for SwiftPay use case)
+  // Individual notification toggles (for Mannitoks use case)
   const [toggles, setToggles] = useState<Record<string, boolean>>({
     'Transaction Alerts': true,
     'Money Received Notifications': true,

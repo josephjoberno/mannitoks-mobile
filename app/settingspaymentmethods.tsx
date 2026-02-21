@@ -28,7 +28,7 @@ const SettingsPaymentMethods = () => {
 
     const onAddNew = useCallback(() => {
         navigation.navigate("addnewpayment")
-    }, []);
+    }, [navigation]);
 
     const PaymentCard = ({ icon, label, connected, onPress }: CardProps) => {
         return (

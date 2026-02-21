@@ -51,7 +51,7 @@ const SLIDES: Slide[] = [
     key: "manage",
     title: "Manage and Track Your Money in One Place",
     subtitle:
-      "Need to send money urgently? No problem! With SwiftPay, you can transfer funds quickly and conveniently, even on the go.",
+      "Need to send money urgently? No problem! With Mannitoks, you can transfer funds quickly and conveniently, even on the go.",
     cta: "Get Started",
     image: illustrations.onboarding3,
     darkImage: illustrations.onboarding3Dark

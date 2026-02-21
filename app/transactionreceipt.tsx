@@ -21,8 +21,8 @@ interface ReceiptProps {
     transactionId?: string;
     referenceId?: string;
     notes?: string;
-    brand?: string; // SwiftPay
-    domain?: string; // www.swiftpay.yourdomain
+    brand?: string; // Mannitoks
+    domain?: string; // www.mannitoks.yourdomain
 }
 
 const currencyFmt = (n: number) => n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -52,8 +52,8 @@ export default function ReceiptScreen(props: ReceiptProps) {
     const transactionId = props.transactionId ?? '241220230940';
     const referenceId = props.referenceId ?? 'H37SK7D9';
     const notes = props.notes ?? 'Illustration Design Freelance Payments';
-    const brand = props.brand ?? 'SwiftPay';
-    const domain = props.domain ?? 'www.swiftpay.yourdomain';
+    const brand = props.brand ?? 'Mannitoks';
+    const domain = props.domain ?? 'www.mannitoks.yourdomain';
 
     const onShare = () => {
         // TODO: use expo-sharing to share a generated PDF or image

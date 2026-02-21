@@ -18,7 +18,7 @@ interface WithdrawConfirmationProps {
 const fmt = (n: number) => n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export default function WithdrawConfirmation({
-    recipient = { name: 'Alexia Hershey', email: 'alexia.hershey@gmail.com', avatar: images.user3 },
+    _recipient = { name: 'Alexia Hershey', email: 'alexia.hershey@gmail.com', avatar: images.user3 },
     amount = 1000,
     initialNotes = 'Withdraw for traveling and vacation needs.',
     onSend,

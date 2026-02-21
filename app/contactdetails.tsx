@@ -24,8 +24,8 @@ export default function ContactDetails({
     email = 'charlotte.hanlin@gmail.com',
     avatar = images.user3,
     isFavorite = true,
-    onRequest,
-    onSend,
+    _onRequest,
+    _onSend,
     onDelete,
 }: ContactDetailsProps) {
     const router = useRouter();
@@ -78,7 +78,7 @@ export default function ContactDetails({
                     }]}>{email}</Text>
                     <Text style={[styles.metaText, {
                         color: dark ? COLORS.grayscale200 : '#9CA3AF'
-                    }]}>SwiftPay Account</Text>
+                    }]}>Mannitoks Account</Text>
                 </View>
 
                 <View style={[styles.divider, {

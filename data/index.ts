@@ -10,45 +10,45 @@ export const faqKeywords = [
 export const faqs = [
   // GENERAL
   {
-    question: "What is SwiftPay?",
+    question: "What is Mannitoks?",
     answer:
-      "SwiftPay is a secure money transfer app that allows you to send and receive funds instantly, both locally and internationally. You can also pay bills, top up your phone, and manage your wallet with ease.",
+      "Mannitoks is a secure money transfer app that allows you to send and receive funds instantly, both locally and internationally. You can also pay bills, top up your phone, and manage your wallet with ease.",
     type: "General",
   },
   {
-    question: "How does SwiftPay work?",
+    question: "How does Mannitoks work?",
     answer:
       "Create an account, link your bank or mobile wallet, and start sending money in just a few taps. You can track every transaction and receive instant notifications for all transfers.",
     type: "General",
   },
   {
-    question: "Is SwiftPay available worldwide?",
+    question: "Is Mannitoks available worldwide?",
     answer:
-      "Yes, SwiftPay supports transfers to multiple countries and currencies. Availability and fees may vary depending on your region and local regulations.",
+      "Yes, Mannitoks supports transfers to multiple countries and currencies. Availability and fees may vary depending on your region and local regulations.",
     type: "General",
   },
   {
-    question: "Are there any fees for using SwiftPay?",
+    question: "Are there any fees for using Mannitoks?",
     answer:
-      "Local transfers between SwiftPay users are free. Small service or exchange fees may apply for international or cross-border transfers, displayed before you confirm the transaction.",
+      "Local transfers between Mannitoks users are free. Small service or exchange fees may apply for international or cross-border transfers, displayed before you confirm the transaction.",
     type: "General",
   },
   {
     question: "How long do transfers take?",
     answer:
-      "Transfers between SwiftPay users are instant. Bank or international transfers may take 1–3 business days, depending on the recipient’s bank and location.",
+      "Transfers between Mannitoks users are instant. Bank or international transfers may take 1–3 business days, depending on the recipient’s bank and location.",
     type: "General",
   },
   {
-    question: "Can I use SwiftPay for bill payments?",
+    question: "Can I use Mannitoks for bill payments?",
     answer:
-      "Yes. SwiftPay allows you to pay for utilities, internet, and mobile top-ups directly from your wallet with just a few taps.",
+      "Yes. Mannitoks allows you to pay for utilities, internet, and mobile top-ups directly from your wallet with just a few taps.",
     type: "General",
   },
 
   // ACCOUNT
   {
-    question: "How do I create a SwiftPay account?",
+    question: "How do I create a Mannitoks account?",
     answer:
       "Download the app, sign up with your phone number or email, and verify your identity using a valid ID. Once verified, you can start sending and receiving money.",
     type: "Account",
@@ -68,7 +68,7 @@ export const faqs = [
 
   // TRANSFERS
   {
-    question: "How do I send money with SwiftPay?",
+    question: "How do I send money with Mannitoks?",
     answer:
       "Open the app, tap on the Transfer button, select a recipient from your contacts or enter their details, add the amount, and confirm. You’ll get an instant confirmation once it’s sent.",
     type: "Transfers",
@@ -76,27 +76,27 @@ export const faqs = [
   {
     question: "How do I receive money?",
     answer:
-      "When someone sends you money, you’ll receive a notification instantly. The funds will appear in your SwiftPay wallet or linked bank account.",
+      "When someone sends you money, you’ll receive a notification instantly. The funds will appear in your Mannitoks wallet or linked bank account.",
     type: "Transfers",
   },
   {
     question: "Can I cancel a transfer after sending it?",
     answer:
-      "Transfers to another SwiftPay user are instant and can’t be canceled once completed. For pending bank transfers, contact our support team immediately.",
+      "Transfers to another Mannitoks user are instant and can’t be canceled once completed. For pending bank transfers, contact our support team immediately.",
     type: "Transfers",
   },
 
   // SECURITY
   {
-    question: "How does SwiftPay keep my money safe?",
+    question: "How does Mannitoks keep my money safe?",
     answer:
-      "SwiftPay uses advanced encryption, two-factor authentication, and fraud monitoring to ensure your personal and financial data stay protected at all times.",
+      "Mannitoks uses advanced encryption, two-factor authentication, and fraud monitoring to ensure your personal and financial data stay protected at all times.",
     type: "Security",
   },
   {
     question: "What should I do if I notice suspicious activity?",
     answer:
-      "Go to Security Settings to freeze your account temporarily, then contact SwiftPay Support. Our team will help you secure your account and investigate any unauthorized actions.",
+      "Go to Security Settings to freeze your account temporarily, then contact Mannitoks Support. Our team will help you secure your account and investigate any unauthorized actions.",
     type: "Security",
   },
   {

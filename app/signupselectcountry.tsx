@@ -45,7 +45,7 @@ const SignupSelectCountry: React.FC<Props> = ({ progress = 0.5 }) => {
         );
     }, [query]);
 
-    const selectedCountry = useMemo(
+    const _selectedCountry = useMemo(
         () => COUNTRIES.find((c) => c.code === selected) || null,
         [selected]
     );

@@ -64,7 +64,7 @@ const ProofOfResidency: React.FC<Props> = ({ progress = 0.75 }) => {
         [selected]
     );
 
-    const handleContinue = () => {
+    const _handleContinue = () => {
         if (!selectedMethod) return;
         // navigation.navigate("UploadDocument", { method: selectedMethod.key });
     };

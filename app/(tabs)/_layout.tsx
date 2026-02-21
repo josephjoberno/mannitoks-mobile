@@ -86,7 +86,7 @@ const TabLayout = () => {
         name="scanqrcode"
         options={{
           title: "",
-          tabBarIcon: ({ focused }: { focused: boolean }) => {
+          tabBarIcon: ({ focused: _focused }: { focused: boolean }) => {
             return (
               <View style={{
                 alignItems: "center",

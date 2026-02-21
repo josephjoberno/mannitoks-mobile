@@ -18,7 +18,7 @@ interface TopupConfirmationProps {
 const fmt = (n: number) => n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export default function TopupConfirmation({
-    recipient = { name: 'Alexia Hershey', email: 'alexia.hershey@gmail.com', avatar: images.user3 },
+    _recipient = { name: 'Alexia Hershey', email: 'alexia.hershey@gmail.com', avatar: images.user3 },
     amount = 1000,
     initialNotes = 'Thank you for your good work!',
     onSend,

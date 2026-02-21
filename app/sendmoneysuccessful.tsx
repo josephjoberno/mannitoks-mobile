@@ -31,9 +31,9 @@ export default function MoneySent({
     transactionId = '241220230942',
     referenceId = 'J2D8ZOX4',
     notes = 'Thank you for your good work!',
-    onClose,
-    onDownload,
-    onShare,
+    _onClose,
+    _onDownload,
+    _onShare,
 }: MoneySentProps) {
     const navigation = useNavigation<NavigationProp<any>>();
     const { colors, dark } = useTheme();

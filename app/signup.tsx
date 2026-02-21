@@ -1,3 +1,4 @@
+// eslint-disable-next-line import/no-named-as-default
 import Checkbox from 'expo-checkbox';
 import { useNavigation } from 'expo-router';
 import React, { useCallback, useEffect, useReducer, useState } from 'react';
@@ -50,8 +51,8 @@ type Nav = {
 const Signup = () => {
     const { navigate } = useNavigation<Nav>();
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
-    const [isLoading, setIsLoading] = useState(false);
-    const [error, setError] = useState(null);
+    const [_isLoading, _setIsLoading] = useState(false);
+    const [_error, _setError] = useState(null);
     const [isChecked, setChecked] = useState(false);
     const { colors, dark } = useTheme();
     const [modalVisible, setModalVisible] = useState(false);
@@ -68,28 +69,28 @@ const Signup = () => {
         [dispatchFormState]);
 
     useEffect(() => {
-        if (error) {
-            Alert.alert('An error occured', error)
+        if (_error) {
+            Alert.alert('An error occured', _error)
         }
-    }, [error]);
+    }, [_error]);
 
     // Implementing apple authentication
-    const appleAuthHandler = () => {
+    const _appleAuthHandler = () => {
         console.log("Apple Authentication")
     };
 
     // Implementing facebook authentication
-    const facebookAuthHandler = () => {
+    const _facebookAuthHandler = () => {
         console.log("Facebook Authentication")
     };
 
     // Implementing google authentication
-    const googleAuthHandler = () => {
+    const _googleAuthHandler = () => {
         console.log("Google Authentication")
     };
 
     // Implementing x authentication
-    const xAuthHandler = () => {
+    const _xAuthHandler = () => {
         console.log("X Authentication")
     };
 
@@ -183,7 +184,7 @@ const Signup = () => {
                             <View style={styles.privacyContainer}>
                                 <Text style={[styles.privacy, {
                                     color: dark ? COLORS.white : COLORS.black
-                                }]}>I agree to SwiftPay</Text>
+                                }]}>I agree to Mannitoks</Text>
                                 <Text style={[styles.privacy, {
                                     color: dark ? COLORS.white : COLORS.green2
                                 }]}>{" "}Terms & Conditions</Text>

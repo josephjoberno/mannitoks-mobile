@@ -48,7 +48,7 @@ const AccountScreen = () => {
 
         // Set the image
         setImage({ uri: tempUri })
-      } catch (error) { }
+      } catch (_error) { }
     };
 
     return (
@@ -84,7 +84,7 @@ const AccountScreen = () => {
 
     const toggleDarkMode = () => {
       setIsDarkMode((prev) => !prev);
-      dark ? setScheme('light') : setScheme('dark')
+      setScheme(dark ? 'light' : 'dark')
     };
 
     return (

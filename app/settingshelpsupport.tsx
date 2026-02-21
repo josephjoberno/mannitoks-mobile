@@ -23,16 +23,16 @@ const SettingsHelpSupport = () => {
   // Replace with your actual routes/URLs
   const onFAQ = useCallback(() => {
      navigation.navigate("settingsfaq")
-  }, []);
+  }, [navigation]);
   const onContactSupport = useCallback(() => {
     navigation.navigate("settingscontactsupport")
-  }, []);
+  }, [navigation]);
   const onPrivacy = useCallback(() => {
     navigation.navigate("settingsprivacypolicy")
-  }, []);
+  }, [navigation]);
   const onTerms = useCallback(() => {
     navigation.navigate("settingstermsofservice")
-  }, []);
+  }, [navigation]);
   const onPartner = useCallback(() => {
     // navigate('PartnerProgram')
   }, []);

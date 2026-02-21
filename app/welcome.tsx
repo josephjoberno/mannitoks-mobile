@@ -24,7 +24,7 @@ const WelcomeScreen = () => {
                     }]}>Let&apos;s Get Started!</Text>
                     <Text style={[styles.subtitle, {
                         color: dark ? COLORS.grayscale200 : COLORS.grayscale700,
-                    }]}>With SwiftPay, sending and receiving money is easier than ever before.</Text>
+                    }]}>With Mannitoks, sending and receiving money is easier than ever before.</Text>
                 </View>
             </View>
             <View style={styles.bottomContainer}>

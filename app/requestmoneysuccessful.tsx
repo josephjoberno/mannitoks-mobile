@@ -31,9 +31,9 @@ export default function MoneyRequest({
     transactionId = '241220230942',
     referenceId = 'J2D8ZOX4',
     notes = "I'm asking for a finance app project salary",
-    onClose,
-    onDownload,
-    onShare,
+    _onClose,
+    _onDownload,
+    _onShare,
 }: MoneyRequestProps) {
     const navigation = useNavigation<NavigationProp<any>>();
     const { colors, dark } = useTheme();

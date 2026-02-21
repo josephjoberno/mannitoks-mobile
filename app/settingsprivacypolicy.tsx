@@ -44,7 +44,7 @@ const SettingsPrivacyPolicy = () => {
                     </Text>
 
                     <Text style={[styles.paragraph, { color: dark ? COLORS.grayscale400 : '#5A5A5A' }]}>
-                        Welcome to SwiftPay! Your privacy is important to us. This Privacy Policy explains how we
+                        Welcome to Mannitoks! Your privacy is important to us. This Privacy Policy explains how we
                         collect, use, disclose, and protect your information when you use our money transfer
                         services and mobile application.
                     </Text>
@@ -97,7 +97,7 @@ const SettingsPrivacyPolicy = () => {
                     <Section
                         index={10}
                         title="Children’s Privacy"
-                        body="SwiftPay is intended for individuals who can legally enter a contract (typically 18+). We do not knowingly collect personal data from children without appropriate consent where required by law."
+                        body="Mannitoks is intended for individuals who can legally enter a contract (typically 18+). We do not knowingly collect personal data from children without appropriate consent where required by law."
                     />
                     <Section
                         index={11}
@@ -107,12 +107,12 @@ const SettingsPrivacyPolicy = () => {
                     <Section
                         index={12}
                         title="Policy Updates"
-                        body="We may update this Privacy Policy to reflect changes in technology, law, or our services. We will post the updated date above and, where appropriate, notify you via the app or email. Your continued use of SwiftPay signifies acceptance of the updated policy."
+                        body="We may update this Privacy Policy to reflect changes in technology, law, or our services. We will post the updated date above and, where appropriate, notify you via the app or email. Your continued use of Mannitoks signifies acceptance of the updated policy."
                     />
                     <Section
                         index={13}
                         title="Contact Us"
-                        body="Questions or requests regarding this Privacy Policy can be sent to privacy@swiftpay.app. Please include your name, registered email or phone, and a description of your request."
+                        body="Questions or requests regarding this Privacy Policy can be sent to privacy@mannitoks.app. Please include your name, registered email or phone, and a description of your request."
                     />
                 </ScrollView>
             </View>

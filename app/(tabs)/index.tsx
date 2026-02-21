@@ -98,7 +98,7 @@ const ActionButton: React.FC<{ icon: React.ReactNode; label: string; onPress?: (
   </TouchableOpacity>
 );
 
-export default function SwiftPayHome() {
+export default function MannitoksHome() {
   const navigation = useNavigation<NavigationProp<any>>();
   const { dark } = useTheme();
 
@@ -173,7 +173,7 @@ const HeaderBar = () => (
   <View style={styles.headerBar}>
     {/* left glyph */}
     <MaterialCommunityIcons name="feather" size={22} color={COLORS.greyscale900} />
-    <Text style={styles.headerTitle}>SwiftPay</Text>
+    <Text style={styles.headerTitle}>Mannitoks</Text>
     <View style={styles.headerRight}>
       <TouchableOpacity 
         onPress={()=>navigation.navigate("notifications")}

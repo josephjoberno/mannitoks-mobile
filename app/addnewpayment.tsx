@@ -31,7 +31,7 @@ const initialState = {
 // Add New Payment Screen
 const AddNewPayment = () => {
     const navigation = useNavigation<NavigationProp<any>>();
-    const [error, setError] = useState(null);
+    const [error, _setError] = useState(null);
     const [formState, dispatchFormState] = useReducer(reducer, initialState);
     const { colors, dark } = useTheme();
 
